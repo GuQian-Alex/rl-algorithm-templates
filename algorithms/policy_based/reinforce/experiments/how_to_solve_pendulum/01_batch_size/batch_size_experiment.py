@@ -1,5 +1,6 @@
 """Pendulum REINFORCE: 每次用 1 条还是 10 条完整轨迹更新？"""
 import argparse
+import sys
 import csv
 from pathlib import Path
 
@@ -7,6 +8,8 @@ import gymnasium as gym
 import numpy as np
 import torch
 from torch import nn
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from vanilla_reinforce import (
     ACTION_METRIC_TITLES, compute_action_metrics, evaluate,

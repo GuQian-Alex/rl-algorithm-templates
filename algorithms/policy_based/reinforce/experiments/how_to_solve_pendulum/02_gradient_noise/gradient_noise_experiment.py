@@ -1,5 +1,6 @@
 """固定 Pendulum 策略，比较 1 局与 10 局的 REINFORCE 梯度噪声。"""
 import argparse
+import sys
 import csv
 from pathlib import Path
 
@@ -7,6 +8,8 @@ import gymnasium as gym
 import numpy as np
 import torch
 from torch import nn
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / '01_batch_size'))
 
 from batch_size_experiment import rollout
 from vanilla_reinforce import get_distribution, network, plt
