@@ -20,6 +20,8 @@ python algorithms/policy_based/reinforce/experiments/how_to_solve_pendulum/05_va
 
 ## 策略得分提高了吗？价值网络预测得怎么样？
 
+![有无状态价值基线的早期评估曲线](pendulum_value_baseline_comparison.png)
+
 | 种子 | 不加价值基线：末段均值 | 加价值基线：末段均值 | 改善 |
 | --- | ---: | ---: | ---: |
 | 0 | −1753.8 | −1617.3 | +136.5 |

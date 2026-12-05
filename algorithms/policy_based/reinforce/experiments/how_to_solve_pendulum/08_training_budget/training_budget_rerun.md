@@ -18,6 +18,8 @@ python algorithms/policy_based/reinforce/experiments/how_to_solve_pendulum/08_tr
 
 ## 三个种子各进步了多少？
 
+![三个种子的 1000 万步评估曲线](pendulum_10m_learning_curve.png)
+
 | 种子 | 20 万步 | 100 万步 | 200 万步 | 500 万步 | 1000 万步 | 首末差值 |
 |---|---:|---:|---:|---:|---:|---:|
 | 0 | -1576.70 | -999.75 | -655.44 | -131.24 | -116.78 | 1459.93 |

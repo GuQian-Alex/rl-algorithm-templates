@@ -19,6 +19,8 @@ python algorithms/policy_based/reinforce/experiments/how_to_solve_pendulum/01_ba
 
 ## 三个种子的结果怎样？
 
+![Batch 1 和 Batch 10 的评估回报](pendulum_batch_comparison.png)
+
 | 训练种子 | Batch 1 末段均值 | Batch 10 末段均值 | 差值（10 − 1） | Batch 1 最后一测 | Batch 10 最后一测 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 0 | −1720.3 | −1785.8 | −65.5 | −1585.2 | −1776.0 |

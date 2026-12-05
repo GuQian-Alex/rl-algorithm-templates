@@ -21,6 +21,8 @@ python algorithms/policy_based/reinforce/experiments/how_to_solve_pendulum/02_gr
 
 ## 梯度方差实际降低了多少？
 
+![单局梯度与 10 局平均梯度的方差](pendulum-gradient-variance-two-bars.png)
+
 | 固定策略种子 | Batch 1 梯度方差总和 | Batch 10 梯度方差总和 | 方差剩余比例 | 波动幅度剩余比例 |
 | --- | ---: | ---: | ---: | ---: |
 | 0 | 4.475 × 10⁹ | 4.194 × 10⁸ | 9.37% | 30.61% |
