@@ -23,6 +23,8 @@ python algorithms/policy_based/reinforce/experiments/how_to_solve_pendulum/06_tr
 
 ## 两个策略的实际轨迹有什么区别？
 
+![同一起始状态的摆角和角速度回放](pendulum_trajectory_replay.png)
+
 | 最终策略 | 固定 10 局均分 | 从顶部以外起步的 8 局，摆进 15° 的局数 | 摆进 15° 且角速度降到 1 rad/s 以内 |
 |---|---:|---:|---:|
 | seed 0 | −1576.70 | 0/8 | 0/8 |

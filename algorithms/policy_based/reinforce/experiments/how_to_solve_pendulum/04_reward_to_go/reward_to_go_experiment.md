@@ -19,6 +19,8 @@ python algorithms/policy_based/reinforce/experiments/how_to_solve_pendulum/04_re
 
 ## 三个种子的结果怎样？
 
+![整局回报与 reward-to-go 的评估曲线](pendulum_rtg_comparison.png)
+
 | 种子 | 整局回报组：末段平均 | Reward-to-go 组：末段平均 | 改善 |
 | --- | ---: | ---: | ---: |
 | 0 | −1785.8 | −1753.8 | +32.0 |
