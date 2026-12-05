@@ -1,12 +1,12 @@
 # Pendulum：固定策略测梯度噪声
 
-## 1. 问题与假设
+## 固定策略时，10 局平均能降低梯度噪声吗？
 
 上一轮比较了相同交互预算下的 Batch 1 与 Batch 10，但更新次数也从 1,000 次变成了 100 次。这里单独检验：**完全不更新策略，只把 10 条独立轨迹的梯度取平均，梯度估计会更稳定吗？**
 
 若每条轨迹的梯度独立、来自同一固定策略，10 条梯度的平均值和单条梯度具有相同的期望，而平均后的方差是单条的 1/10。标准差是方差的平方根，所以典型波动幅度应当是原来的约 31.6%。
 
-## 2. 对照设置
+## 怎样只测梯度噪声，不混入训练效果？
 
 - 使用种子 0、1、2 对应的三个不同初始策略。网络、可学习标准差、采样方式和整回合回报加权同上一轮。锁定所有参数，不创建优化器。
 - 每个策略各采样 1,000 条完整轨迹，每条 200 步，每条用独立的初始状态种子；保存每条轨迹对 1,218 个参数的原始梯度。
@@ -16,10 +16,10 @@
 运行方式（仓库根目录）：
 
 ```bash
-python algorithms/policy_based/reinforce/experiments/how_to_solve_pendulum/gradient_noise_experiment.py --output runs/pendulum-gradient-noise-01
+python algorithms/policy_based/reinforce/experiments/how_to_solve_pendulum/02_gradient_noise/gradient_noise_experiment.py --output runs/pendulum-gradient-noise-01
 ```
 
-## 3. 结果
+## 梯度方差实际降低了多少？
 
 | 固定策略种子 | Batch 1 梯度方差总和 | Batch 10 梯度方差总和 | 方差剩余比例 | 波动幅度剩余比例 |
 | --- | ---: | ---: | ---: | ---: |
@@ -29,7 +29,7 @@ python algorithms/policy_based/reinforce/experiments/how_to_solve_pendulum/gradi
 
 共核对 3,000 条轨迹和 300 个十轨迹组。每个策略采样前后的全部参数逐项相同。用保存的梯度重新算过方差；另验证同一组 10 条轨迹的联合 loss 求梯度，与 10 条单独梯度取均值在浮点误差内一致。
 
-## 4. 结论与下一步
+## 结果能说明什么，不能说明什么？
 
 **对这三个固定策略，10 局取平均后，梯度方差剩下约 9%–10%，波动幅度剩下约 30%–32%。** 这是对独立采样平均会降噪的实测验证。只测了未训练的初始策略，没有测训练后期，也没有在这里测回报或更新效率。它不能证明上一轮回报的差异全部来自降噪，更不能推出 batch 越大越好。
 

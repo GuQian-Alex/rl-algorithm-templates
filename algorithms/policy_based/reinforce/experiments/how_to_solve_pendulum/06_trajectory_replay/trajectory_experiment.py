@@ -1,11 +1,14 @@
 """复现价值基线训练，记录最终策略在相同起点的实际摆动轨迹。"""
 import argparse
+import sys
 import csv
 from pathlib import Path
 
 import gymnasium as gym
 import numpy as np
 import torch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / '05_value_baseline'))
 
 import value_baseline_experiment as baseline
 
