@@ -1,0 +1,230 @@
+{
+  "baseline": {
+    "rows": [
+      {
+        "seed": 101,
+        "TD": {
+          "stochastic": 105.62,
+          "deterministic": 111.4,
+          "steps": 819105,
+          "first_pass_steps": null,
+          "truncations": 322,
+          "variance_ratio": 0.9977909739481663,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 37.16,
+          "deterministic": 49.69,
+          "steps": 604362,
+          "first_pass_steps": null,
+          "truncations": 132,
+          "variance_ratio": 0.3861528963040464,
+          "probe_trajectories": 64
+        }
+      },
+      {
+        "seed": 202,
+        "TD": {
+          "stochastic": 185.38,
+          "deterministic": 44.02,
+          "steps": 1340661,
+          "first_pass_steps": null,
+          "truncations": 730,
+          "variance_ratio": 0.6799042122696249,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 68.87,
+          "deterministic": 70.35,
+          "steps": 908461,
+          "first_pass_steps": null,
+          "truncations": 357,
+          "variance_ratio": 0.37547789010496535,
+          "probe_trajectories": 64
+        }
+      },
+      {
+        "seed": 303,
+        "TD": {
+          "stochastic": 49.69,
+          "deterministic": 49.06,
+          "steps": 395110,
+          "first_pass_steps": null,
+          "truncations": 114,
+          "variance_ratio": 0.39710442131759244,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 202.21,
+          "deterministic": 62.62,
+          "steps": 1846704,
+          "first_pass_steps": 909935,
+          "truncations": 1339,
+          "variance_ratio": 0.7834478047679747,
+          "probe_trajectories": 64
+        }
+      },
+      {
+        "seed": 404,
+        "TD": {
+          "stochastic": 1000.0,
+          "deterministic": 1000.0,
+          "steps": 3222509,
+          "first_pass_steps": 830188,
+          "truncations": 2814,
+          "variance_ratio": 0.7425514367682139,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 978.8,
+          "deterministic": 1000.0,
+          "steps": 1734824,
+          "first_pass_steps": 572587,
+          "truncations": 1310,
+          "variance_ratio": 0.7599000099270906,
+          "probe_trajectories": 64
+        }
+      },
+      {
+        "seed": 505,
+        "TD": {
+          "stochastic": 162.63,
+          "deterministic": 87.35,
+          "steps": 1920111,
+          "first_pass_steps": 396240,
+          "truncations": 1315,
+          "variance_ratio": 0.6903305133298991,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 123.09,
+          "deterministic": 226.02,
+          "steps": 2751404,
+          "first_pass_steps": 355868,
+          "truncations": 2166,
+          "variance_ratio": 0.12532619998588257,
+          "probe_trajectories": 64
+        }
+      }
+    ],
+    "shared_steps": 395110,
+    "auc_per_step": {
+      "TD": 308.36537,
+      "MC": 295.17334
+    }
+  },
+  "rtg_baseline": {
+    "rows": [
+      {
+        "seed": 101,
+        "TD": {
+          "stochastic": 990.04,
+          "deterministic": 1000.0,
+          "steps": 3853457,
+          "first_pass_steps": 900838,
+          "truncations": 3560,
+          "variance_ratio": 0.6828466825438996,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 822.22,
+          "deterministic": 1000.0,
+          "steps": 3198493,
+          "first_pass_steps": 901619,
+          "truncations": 2843,
+          "variance_ratio": 0.6278829107626627,
+          "probe_trajectories": 64
+        }
+      },
+      {
+        "seed": 202,
+        "TD": {
+          "stochastic": 1000.0,
+          "deterministic": 1000.0,
+          "steps": 2988196,
+          "first_pass_steps": 764801,
+          "truncations": 2587,
+          "variance_ratio": 0.736779251288277,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 1000.0,
+          "deterministic": 1000.0,
+          "steps": 3639675,
+          "first_pass_steps": 233386,
+          "truncations": 3160,
+          "variance_ratio": 0.6106899472660553,
+          "probe_trajectories": 64
+        }
+      },
+      {
+        "seed": 303,
+        "TD": {
+          "stochastic": 953.24,
+          "deterministic": 681.22,
+          "steps": 3260977,
+          "first_pass_steps": 604019,
+          "truncations": 2772,
+          "variance_ratio": 0.6610769309894025,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 989.82,
+          "deterministic": 1000.0,
+          "steps": 3920368,
+          "first_pass_steps": 791303,
+          "truncations": 3557,
+          "variance_ratio": 0.6124349840899468,
+          "probe_trajectories": 64
+        }
+      },
+      {
+        "seed": 404,
+        "TD": {
+          "stochastic": 1000.0,
+          "deterministic": 1000.0,
+          "steps": 4098506,
+          "first_pass_steps": 642195,
+          "truncations": 3760,
+          "variance_ratio": 0.6952497422497522,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 1000.0,
+          "deterministic": 1000.0,
+          "steps": 3922285,
+          "first_pass_steps": 203458,
+          "truncations": 3602,
+          "variance_ratio": 0.6222227441448596,
+          "probe_trajectories": 64
+        }
+      },
+      {
+        "seed": 505,
+        "TD": {
+          "stochastic": 1000.0,
+          "deterministic": 1000.0,
+          "steps": 3898378,
+          "first_pass_steps": 1343292,
+          "truncations": 3572,
+          "variance_ratio": 0.7714057617097045,
+          "probe_trajectories": 64
+        },
+        "MC": {
+          "stochastic": 1000.0,
+          "deterministic": 1000.0,
+          "steps": 3531361,
+          "first_pass_steps": 527999,
+          "truncations": 3033,
+          "variance_ratio": 0.6209740718412956,
+          "probe_trajectories": 64
+        }
+      }
+    ],
+    "shared_steps": 2988196,
+    "auc_per_step": {
+      "TD": 851.0619000000002,
+      "MC": 858.96414
+    }
+  }
+}
