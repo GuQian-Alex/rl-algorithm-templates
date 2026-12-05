@@ -1,5 +1,7 @@
 # Learned baseline 对照实验
 
+[完整补跑和 MC/TD 对照（PR #17）](17_inverted_pendulum_baselines/README.md)
+
 此实验比较当前 `learned_baseline_version.py` 与 `my_minimal_continuous.py`，不修改两份教学代码。`core.py` 复用它们的网络、分布和采样函数，并忠实复现更新公式。`test_experiment.py` 直接调用原文件的 `train()` 核对一次完整更新。
 
 后续的 `rtg_baseline` 消融实验对应新教学文件 `rtg_learned_baseline_version.py`：只将 actor 权重从整回合 `R-V(s_t)` 改成 `G_t-V(s_t)`，其余设置和 TD critic 更新保持不变。两个原始版本仍使用原有公式。

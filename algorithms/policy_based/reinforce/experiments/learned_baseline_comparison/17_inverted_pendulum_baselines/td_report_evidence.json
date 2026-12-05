@@ -1,0 +1,213 @@
+{
+  "horizon": 395110,
+  "results": {
+    "vanilla": [
+      {
+        "seed": 101,
+        "steps": 528172,
+        "attained": null,
+        "final": 36.45,
+        "best": 985.62,
+        "deterministic": 26.76,
+        "common_at": 46.55,
+        "common_auc": 323.84600782060687,
+        "attained_in_common": false
+      },
+      {
+        "seed": 202,
+        "steps": 745516,
+        "attained": null,
+        "final": 244.86,
+        "best": 901.94,
+        "deterministic": 1000.0,
+        "common_at": 528.5,
+        "common_auc": 135.68220672724053,
+        "attained_in_common": false
+      },
+      {
+        "seed": 303,
+        "steps": 400912,
+        "attained": null,
+        "final": 173.25,
+        "best": 173.25,
+        "deterministic": 160.13,
+        "common_at": 97.15,
+        "common_auc": 92.62438219736275,
+        "attained_in_common": false
+      },
+      {
+        "seed": 404,
+        "steps": 1626080,
+        "attained": 1195548,
+        "final": 161.28,
+        "best": 1000.0,
+        "deterministic": 92.61,
+        "common_at": 888.75,
+        "common_auc": 324.20402913112804,
+        "attained_in_common": false
+      },
+      {
+        "seed": 505,
+        "steps": 876213,
+        "attained": null,
+        "final": 345.35,
+        "best": 967.46,
+        "deterministic": 106.13,
+        "common_at": 116.2,
+        "common_auc": 140.4779457619397,
+        "attained_in_common": false
+      }
+    ],
+    "baseline": [
+      {
+        "seed": 101,
+        "steps": 819105,
+        "attained": null,
+        "final": 105.62,
+        "best": 990.33,
+        "deterministic": 111.4,
+        "common_at": 86.9,
+        "common_auc": 167.3032222672167,
+        "attained_in_common": false
+      },
+      {
+        "seed": 202,
+        "steps": 1340661,
+        "attained": null,
+        "final": 185.38,
+        "best": 972.12,
+        "deterministic": 44.02,
+        "common_at": 833.8,
+        "common_auc": 339.0741916175242,
+        "attained_in_common": false
+      },
+      {
+        "seed": 303,
+        "steps": 395110,
+        "attained": null,
+        "final": 49.69,
+        "best": 758.79,
+        "deterministic": 49.06,
+        "common_at": 51.1,
+        "common_auc": 146.50280668674546,
+        "attained_in_common": false
+      },
+      {
+        "seed": 404,
+        "steps": 3222509,
+        "attained": 830188,
+        "final": 1000.0,
+        "best": 983.2,
+        "deterministic": 1000.0,
+        "common_at": 1000.0,
+        "common_auc": 468.06604970767637,
+        "attained_in_common": false
+      },
+      {
+        "seed": 505,
+        "steps": 1920111,
+        "attained": 396240,
+        "final": 162.63,
+        "best": 958.07,
+        "deterministic": 87.35,
+        "common_at": 1000.0,
+        "common_auc": 421.17863620257646,
+        "attained_in_common": false
+      }
+    ],
+    "rtg_baseline": [
+      {
+        "seed": 101,
+        "steps": 3853457,
+        "attained": 900838,
+        "final": 990.04,
+        "best": 1000.0,
+        "deterministic": 1000.0,
+        "common_at": 1000.0,
+        "common_auc": 503.144710207284,
+        "attained_in_common": false
+      },
+      {
+        "seed": 202,
+        "steps": 2988196,
+        "attained": 764801,
+        "final": 1000.0,
+        "best": 993.65,
+        "deterministic": 1000.0,
+        "common_at": 1000.0,
+        "common_auc": 382.60589544683756,
+        "attained_in_common": false
+      },
+      {
+        "seed": 303,
+        "steps": 3260977,
+        "attained": 604019,
+        "final": 953.24,
+        "best": 1000.0,
+        "deterministic": 681.22,
+        "common_at": 176.4,
+        "common_auc": 399.1037165599453,
+        "attained_in_common": false
+      },
+      {
+        "seed": 404,
+        "steps": 4098506,
+        "attained": 642195,
+        "final": 1000.0,
+        "best": 962.14,
+        "deterministic": 1000.0,
+        "common_at": 1000.0,
+        "common_auc": 552.6247526005416,
+        "attained_in_common": false
+      },
+      {
+        "seed": 505,
+        "steps": 3898378,
+        "attained": 1343292,
+        "final": 1000.0,
+        "best": 1000.0,
+        "deterministic": 1000.0,
+        "common_at": 910.7,
+        "common_auc": 692.261702816937,
+        "attained_in_common": false
+      }
+    ]
+  },
+  "gradient_ratios": [
+    [
+      0.9977909739481663,
+      0.6799042122696249,
+      0.39710442131759244,
+      0.7425514367682139,
+      0.6903305133298991
+    ],
+    [
+      0.6828466825438996,
+      0.736779251288277,
+      0.6610769309894025,
+      0.6952497422497522,
+      0.7714057617097045
+    ],
+    [
+      0.36038380167802603,
+      0.3504109537640199,
+      0.36649502377991844,
+      0.3110033467767073,
+      0.3568501774654981
+    ]
+  ],
+  "software": {
+    "torch": "2.5.1+cpu",
+    "numpy": "2.1.3",
+    "gymnasium": "1.1.1",
+    "mujoco": "3.3.7",
+    "matplotlib": "3.10.1"
+  },
+  "python": "3.12.14",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "source_hashes": {
+    "vanilla": "cf55b2f1aeb09b287169d8cf7ee67535b61e41c07ced049b3acf761f2a501e43",
+    "baseline": "4add873c27177dc474becee024166d2d7b3bcca60f1db170fa85caecc8fafb19",
+    "rtg_baseline": "f1559140454eb5280dbe3671f30ae2b760a71b19ea48e6fcf415adcbf403a68a"
+  }
+}
